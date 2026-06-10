@@ -30,19 +30,12 @@ Aplicación frontend desarrollada con React + TypeScript enfocada en la venta de
 ## ⚙️ Actividades Realizadas
 
 ✅ Creación del proyecto con React + Vite + TypeScript
-
 ✅ Instalación y configuración de TailwindCSS
-
 ✅ Instalación y configuración de Shadcn/UI (Tema Nova)
-
 ✅ Desarrollo de Layout moderno utilizando bibliotecas UI
-
 ✅ Creación de componentes reutilizables
-
 ✅ Navegación con React Router
-
 ✅ Consumo de API con Axios
-
 ✅ Gestión de datos con TanStack Query
 
 ## 📂 Evidencias Kevin Quispe
@@ -62,16 +55,13 @@ Aplicación frontend desarrollada con React + TypeScript enfocada en la venta de
 ## 📂 Evidencias Junior Cueva
 
 ### 🔹 Creación del proyecto
-![1](image.png)
+![4](image-4.png)
 ### 🔹 Configuración de TailwindCSS
-![2](image-1.png)
-
+![5](image-5.png)
 ### 🔹 Configuración de Shadcn/UI
-![3](image-2.png)
-
+![7](image-6.png)
 ### 🔹 Layout UI Y Consumo de API
-![4](image-3.png)
-## ▶️ Ejecución del Proyecto
+![8](image-7.png)
 
 
 
